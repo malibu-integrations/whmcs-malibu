@@ -1,0 +1,21 @@
+{
+  "schema": "1.0",
+  "type": "whmcs-servers",
+  "name": "malibu",
+  "license": "MIT",
+  "category": "provisioning",
+  "description": {
+    "name": "Malibu AI Reseller Provisioning",
+    "tagline": "Provision, suspend, top up, and monitor isolated API keys for Malibu AI resellers."
+  },
+  "support": {
+    "homepage": "https://malibu.tech",
+    "docs_url": "https://github.com/malibu-integrations/whmcs-malibu"
+  },
+  "authors": [
+    {
+      "name": "Malibu AI",
+      "homepage": "https://malibu.tech"
+    }
+  ]
+}
